@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Full Stack Roadmap Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f1f5f9;
+            color: #334155;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        /* Standard A4 PDF Page Settings */
+        .pdf-page {
+            width: 210mm;
+            height: 297mm;
+            margin: 10mm auto;
+            background: #ffffff;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            position: relative;
+            overflow: hidden;
+            page-break-after: always;
+        }
+
+        @media print {
+            body { background: none; }
+            .pdf-page {
+                margin: 0;
+                box-shadow: none;
+                width: 210mm;
+                height: 297mm;
+            }
+        }
+
+        /* --- PAGE 1: COVER HEADER LAYOUT --- */
+        .cover-header {
+            height: 140mm;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: #ffffff;
+        }
+
+        /* Dotted Road Path Simulation on Cover */
+        .cover-road-path {
+            position: absolute;
+            width: 90%;
+            height: 120px;
+            border-bottom: 3px dashed #0284c7;
+            border-radius: 50%;
+            bottom: 20px;
+            opacity: 0.4;
+        }
+
+        .brand-logo {
+            width: 90px;
+            margin-bottom: 20px;
+        }
+
+        .main-title {
+            font-size: 3rem;
+            color: #0c4a6e;
+            font-weight: 700;
+            letter-spacing: 1px;
+            line-height: 1.2;
+        }
+
+        .sub-title {
+            font-size: 1.1rem;
+            color: #0284c7;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+
+        /* Horizontal Color Accent Bars */
+        .accent-bar-top {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 40%;
+            height: 15px;
+            background: #0284c7;
+        }
+        .accent-bar-bottom {
+            position: absolute;
+            bottom: 40px;
+            left: 0;
+            width: 100%;
+            height: 12px;
+            background: linear-gradient(90deg, #0284c7, #0c4a6e);
+        }
+
+        /* --- PAGE 2 & ONWARD: ROADMAP TRACK LAYOUT --- */
+        .roadmap-body {
+            padding: 20mm 15mm;
+            position: relative;
+            height: 100%;
+        }
+
+        /* The Vertical Side Track Frame */
+        .side-timeline-track {
+            position: absolute;
+            left: 20mm;
+            top: 0;
+            bottom: 0;
+            width: 45px;
+            background-color: #0284c7;
+            border-left: 4px solid #0c4a6e;
+        }
+
+        /* Internal dashed track element replicating the original document design */
+        .side-timeline-track::after {
+            content: '';
+            position: absolute;
+            right: 8px;
+            top: 0;
+            bottom: 0;
+            width: 0px;
+            border-left: 2px dashed #ffffff;
+            opacity: 0.6;
+        }
+
+        .modules-container {
+            margin-left: 55px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .module-block {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 35px;
+            position: relative;
+        }
+
+        /* Replicating the distinct absolute circle badges */
+        .badge-number {
+            position: absolute;
+            left: -58px;
+            top: 4px;
+            width: 36px;
+            height: 36px;
+            background-color: #1e293b;
+            color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+            border: 3px solid #ffffff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+            z-index: 20;
+        }
+
+        .module-content {
+            width: 100%;
+            padding-left: 20px;
+        }
+
+        .module-heading {
+            font-size: 1.4rem;
+            color: #0284c7;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .syllabus-list {
+            list-style: none;
+        }
+
+        .syllabus-list li {
+            font-size: 0.95rem;
+            color: #334155;
+            position: relative;
+            padding-left: 18px;
+            margin-bottom: 6px;
+            line-height: 1.4;
+        }
+
+        /* Customized Bullet Dots */
+        .syllabus-list li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #0c4a6e;
+            font-size: 1.2rem;
+            top: -2px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="pdf-page">
+        <div class="accent-bar-top"></div>
+        
+        <div class="cover-header">
+            <svg class="brand-logo" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="1.5">
+                <path d="M6 19c0 1 1 2 2 2h8c1 0 2-1 2-2V9H6v10zM18 11h2c1 0 1 1 1 1v2c0 1-1 1-1 1h-2v-5zM5 5c2-1 4-1 6 0s4 1 6 0" stroke-linecap="round"/>
+            </svg>
+            <h1 class="main-title">JAVA FULL STACK</h1>
+            <p class="sub-title">Syllabus Roadmap</p>
+            <div class="cover-road-path"></div>
+        </div>
+
+        <div class="accent-bar-bottom"></div>
+    </div>
+
+    <div class="pdf-page">
+        <div class="side-timeline-track"></div>
+
+        <div class="roadmap-body">
+            <div class="modules-container">
+                
+                <div class="module-block">
+                    <div class="badge-number">1</div>
+                    <div class="module-content">
+                        <h2 class="module-heading">C Programming</h2>
+                        <ul class="syllabus-list">
+                            <li>Programming Basics</li>
+                            <li>Functions (Built-In and User Defined)</li>
+                            <li>Pointers Architecture</li>
+                            <li>Arrays Handling Structures</li>
+                            <li>String Transformations</li>
+                            <li>Dynamic Memory Allocation</li>
+                            <li>Structures & Unions</li>
+                            <li>Macros & Preprocessors</li>
+                            <li>Mini Project Assignment</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="module-block">
+                    <div class="badge-number">2</div>
+                    <div class="module-content">
+                        <h2 class="module-heading">CPP Object-Oriented System</h2>
+                        <ul class="syllabus-list">
+                            <li>Introduction to OOPs Concepts</li>
+                            <li>Classes and Objects Architecture</li>
+                            <li>Encapsulation & Data Hiding</li>
+                            <li>Inheritance Mechanics</li>
+                            <li>Polymorphism Overloading & Overriding</li>
+                            <li>File Stream Processing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="module-block">
+                    <div class="badge-number">3</div>
+                    <div class="module-content">
+                        <h2 class="module-heading">Core Java Architecture</h2>
+                        <ul class="syllabus-list">
+                            <li>JVM, JRE, and JDK Internals</li>
+                            <li>Data Type Caching & Variables</li>
+                            <li>String Pool Mechanics & Immutability</li>
+                            <li>Exception Handling Ecosystem</li>
+                            <li>Java Collection Framework Utilities</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

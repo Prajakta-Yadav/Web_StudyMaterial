@@ -1,0 +1,8 @@
+li{
+    background-color: #8e974d;
+}
+
+li:hover{
+    background-color: yellow;
+    color: Red;
+}

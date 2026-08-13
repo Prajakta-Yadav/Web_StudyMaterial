@@ -1,0 +1,21 @@
+Great work! 
+Methods
+Preview: Docs Methods are reusable pieces of code in classes. The difference between a method and a function is that methods are always related to a class or an object.
+ are a powerful way to abstract tasks away and make them repeatable. They allow us to define behavior for 
+classes
+Preview: Docs A class is a blueprint or template for an object in Java.
+, so that the Objects we create can do the things we expect them to. Let’s review everything we have learned about methods so far.
+
+Defining a method : Method declarations will declare a method’s return type, name, and parameters
+Calling a method : Methods are invoked with a . and ()
+Parameters : Inputs to the method and their types are declared in parentheses in the method signature
+Changing Instance Fields : Methods can be used to change the value of an instance field
+Scope : 
+Variables
+Preview: Docs Variables are used whenever there’s a need to store a piece of data and ensures code re-usability.
+ only exist within the domain that they are created in
+Return : The type of the variables that will be 
+output
+Preview: Docs Loading link description
+ are declared in the method declaration
+As you move through more Java material, it will be helpful to frame the tasks you create in terms of methods. This will help you think about what inputs you might need and what output you expect.

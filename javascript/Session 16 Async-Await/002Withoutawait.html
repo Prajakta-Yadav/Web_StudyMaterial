@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of Async Await</title>
+</head>
+<body>
+ 
+    <h3>Example without await keyword</h3>
+    <button id="btn1">Start Coffee</button>
+    <p id="out"></p>
+
+
+    <script>
+      //await keyword is waiting for first line execution for the given time period. 
+
+        const out = document.getElementById('out');  //global variable 
+        function wait(ms){
+           
+            return new Promise((res) => setInterval(res, ms));
+
+        }
+
+        async function startCoffee(){
+           
+
+            out.textContent = 'Making a coffee Starting';
+
+           wait(2000);
+            out.textContent = 'coffee is Ready';
+
+            wait(2000);
+            out.textContent = 'Take The Coffee Here Are Self Service';
+
+            wait(2000);
+            out.textContent = 'Sir, Can You Make a Payment Please';
+        }
+
+         document.getElementById('btn1').onclick = startCoffee;
+        
+    </script>
+</body>
+</html>

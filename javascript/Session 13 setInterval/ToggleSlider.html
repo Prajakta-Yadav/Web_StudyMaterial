@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paragraph Slider Start/ Stop</title>
+
+    <style>
+        p{
+            font-size: 20px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    
+    <p id="msg1">This Is Paragraph One.</p>
+    <p id="msg2">This Is Paragraph Two.</p>
+    <p id="msg3">This Is Paragraph Three.</p>
+
+    <h2 id="clock"></h2>
+
+    <button onclick="stopSlider()">Stop</button>
+    <button onclick="startSlider()">Start</button>
+
+    <script>
+       let slide = [
+        document.getElementById('msg1'),
+        document.getElementById('msg2'),
+        document.getElementById('msg3'),
+       ];
+
+       let index = 0;
+       let id = null;
+
+       function startSlider(){
+         alert('Slider Running');
+        if (id !== null) return; // Prevent multiple intervals
+
+        id = setInterval(() => {
+
+            slide.forEach((p) => (p.style.display = 'none'));
+            slide[index].style.display = 'block';
+
+            index = (index + 1) % slide.length;
+
+            document.getElementById('clock').innerText = new Date().toLocaleTimeString();
+        }, 1000);
+    }
+
+    function stopSlider(){
+        clearInterval(id);
+        alert('Slider Stopped');
+        id = null;
+    }
+    </script>
+</body>
+</html>

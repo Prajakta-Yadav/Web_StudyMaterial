@@ -1,0 +1,312 @@
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f1f5f9;
+            color: #334155;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        /* Standard A4 PDF Page Settings */
+        .pdf-page {
+            width: 210mm;
+            height: 310mm;
+          
+            margin: 10mm auto;
+            background: #ffffff;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            position: relative;
+            overflow: hidden;
+            page-break-after: always;
+        }
+
+        @media print {
+            body { background: none; }
+            .pdf-page {
+                margin: 0;
+                box-shadow: none;
+                width: 210mm;
+                height: 297mm;
+            }
+        }
+
+        /* --- PAGE 1: RECONSTRUCTED COVER HEADER LAYOUT --- */
+        .cover-header {
+            height: 297mm;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            text-align: center;
+            background: #ffffff;
+            padding: 20mm 20mm 30mm 20mm;
+            margin-top: 0%;
+        }
+
+        /* Reconstructed Brand Ribbon Curved Path Style */
+        .cover-road-path {
+            position: absolute;
+            width: 120%;
+            height: 250px;
+            border-bottom: 5px dashed #0284c7;
+            border-radius: 50%;
+            bottom: 60mm;
+            opacity: 0.25;
+            z-index: 1;
+        }
+
+        .brand-logo-container {
+            z-index: 10;
+           
+        }
+
+        /* Clean representation of the Fork Infosystemss Open Book + Butterflies theme */
+       
+        .title-container {
+            z-index: 10;
+            margin-bottom: 20mm;
+        }
+
+        .main-title {
+            font-size: 3.5rem;
+            color: #0c4a6e;
+            font-weight: 700;
+            letter-spacing: 1px;
+            line-height: 1.2;
+        }
+
+        .sub-title {
+            font-size: 1.4rem;
+            color: #0284c7;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-top: 15px;
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+
+        .tagline-text {
+            font-size: 1.5rem;
+            color: #64748b;
+            margin-top: 25px;
+            font-style: italic;
+            font-weight: 500;
+        }
+
+        /* Institutional Footer Contact Details */
+        .cover-footer {
+            width: 100%;
+            z-index: 10;
+            display: flex;
+            justify-content: space-between;
+            text-align: left;
+            border-top: 2px solid #e2e8f0;
+            padding-top: 20px;
+            font-size: 1.5rem;
+            color: #475569;
+            line-height: 1.5;
+        }
+
+        .contact-right {
+            text-align: right;
+        }
+
+        /* Horizontal Color Accent Bars */
+        .accent-bar-top {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 15px;
+            background: linear-gradient(90deg, #0284c7, #0c4a6e);
+            z-index: 15;
+        }
+
+        /* --- ROADMAP TRACK GENERAL LAYOUT --- */
+        .roadmap-body {
+            padding: 20mm 15mm;
+            position: relative;
+            height: 100%;
+        }
+
+        /* The Vertical Side Track Frame */
+        .side-timeline-track {
+            position: absolute;
+            left: 20mm;
+            top: 0;
+            bottom: 0;
+            width: 45px;
+            background-color: #0284c7;
+            border-left: 4px solid #0c4a6e;
+        }
+
+        /* Internal dashed track element */
+        .side-timeline-track::after {
+            content: '';
+            position: absolute;
+            right: 8px;
+            top: 0;
+            bottom: 0;
+            width: 0px;
+            border-left: 2px dashed #ffffff;
+            opacity: 0.6;
+        }
+
+        .modules-container {
+            margin-left: 55px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .module-block {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 28px;
+            position: relative;
+        }
+
+        /* Circle badges */
+        .badge-number {
+            position: absolute;
+            left: -58px;
+            top: 2px;
+            width: 36px;
+            height: 36px;
+            background-color: #1e293b;
+            color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+            border: 3px solid #ffffff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+            z-index: 20;
+        }
+
+        .module-content {
+            width: 100%;
+            padding-left: 20px;
+        }
+
+        .module-heading {
+            font-size: 1.25rem;
+            color: #0284c7;
+            font-weight: 700;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        .syllabus-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4px 15px;
+        }
+
+        .syllabus-list-full {
+            display: block;
+        }
+
+        .item-row {
+            font-size: 0.88rem;
+            color: #334155;
+            position: relative;
+            padding-left: 16px;
+            margin-bottom: 4px;
+            line-height: 1.35;
+        }
+
+        .item-row::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #0c4a6e;
+            font-size: 1.1rem;
+            top: -2px;
+        }
+
+        /* Practical Milestone Blocks Styling */
+        .milestone-container {
+            position: relative;
+            margin: 20px 40 25px 15;
+            background-color: #fef3c7;
+            border: 2px dashed #b45309;
+            border-radius: 8px;
+            padding: 14px 18px;
+        }
+
+        .milestone-container::before {
+            content: '★';
+            position: absolute;
+            left: -39px;
+            top: 14px;
+            width: 22px;
+            height: 22px;
+            background-color: #b45309;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 0.8rem;
+            line-height: 22px;
+            z-index: 25;
+        }
+
+        .milestone-title {
+            color: #b45309;
+            font-weight: 700;
+            font-size: 1rem;
+            margin-bottom: 4px;
+            letter-spacing: 0.5px;
+        }
+
+        .milestone-desc {
+            font-size: 0.85rem;
+            color: #78350f;
+            line-height: 1.4;
+        }
+
+        .page-header-track {
+            font-size: 0.85rem;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 10px;
+            margin-top: 5px;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 5px;
+            text-align: right;
+        }
+
+        /* logo Style first page */ 
+
+.brand-logo-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0px;
+    margin-top: 10px;
+
+}
+
+.fork-logo{
+    width: 350px;
+    height: auto;
+    object-fit: contain;
+}
+
+.institute-name{
+    font-size: 24px;
+    font-weight: 700;
+    color: #0c4a6e;
+}

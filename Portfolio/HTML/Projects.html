@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prajakta Yadav | Portfolio</title>
+
+  <!-- Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      color: #222;
+    }
+
+    /* Header */
+    header {
+      background: #111;
+      color: white;
+      padding: 15px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 50vh;
+      display: flex;
+      flex-direction: column;
+      align-items: left;
+      justify-content: left;
+      gap: 40px;
+      background-color: #094c8e;
+      color: white;
+      padding: 60px 60px;
+      position: fixed;
+    }
+
+    #profilephoto {
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      border: 4px solid white;
+      object-fit: cover;
+    }
+    .hero-text h1 {
+      font-size: 40px;
+      margin: 0;
+      background-color: #094c8e;
+    }
+    .role-text {
+      font-size: 24px;
+      font-weight: bold;
+      margin-top: 10px;
+      background-color: #094c8e;
+    }
+
+    /* Sections */
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      border-left: 5px solid #c1c9d7;
+      padding-left: 10px;
+    }
+
+    #about {
+      width: 80vh;
+      margin-top: 200px;
+      background-color: #222f38;
+      color: white;
+    }
+
+    #about p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: bold;
+
+    }
+
+    /* Skills */
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .skill-item {
+      background: white;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      font-size: 18px;
+    }
+    .skill-item i {
+      font-size: 28px;
+      color: #094c8e;
+    }
+
+    /* Projects */
+    .project img {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    .project, .skill-item {
+      background: white;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* Buttons */
+    a.button {
+      background: #2575fc;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    .contact-icons a.icon-card {
+        text-decoration: none;
+        font-size: 20px;
+        margin-right: 15px;
+        color: white;
+        display: inline-block;
+        margin-top: 10px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        
+    }
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      #profilephoto {
+        width: 180px;
+        height: 180px;
+      }
+      .hero-text h1 {
+        font-size: 32px;
+      }
+      .role-text {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>Prajakta Yadav</h2>
+    <nav>
+      <a href="portfolio.html">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="contact us.html">Contact</a>
+      <a href="#Resume">Resume</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <img id="profilephoto" src="Profile Photo.jpeg" alt="Profile Photo">
+
+    <div class="hero-text">
+      <h1>Hello, I'm <strong>Prajakta</strong></h1>
+      <div class="role-text" id="roleText">Web Developer</div>
+    </div>
+    <div class="contact-icons">
+        <a href="YOUR_INSTAGRAM_LINK" target="_blank" class="icon-card">📸 Instagram</a> <br>
+        <a href="prajaktayadav2883@gmail.com" class="icon-card">📧 prajaktayadav2883@gmail.com</a><br>
+        <a href="tel:YOUR_MOBILE" class="icon-card">📱 &nbsp; +91 8788097878</a><br>
+        <a href="https://github.com/Prajakta-Yadav" target="_blank" class="icon-card">💻 GitHub</a><br>
+        <a href="https://www.linkedin.com/in/prajakta-yadav-a127a4219/" target="_blank" class="icon-card">🔗 LinkedIn</a>
+</div>
+  </div>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2> <br>
+
+    <div class="project">
+      <h3>University Management System</h3>
+      <img src="university project.jpeg" alt="UMS">
+      <p>Developed using Java + JDBC with CRUD operations.</p>
+      <a class="button" href="UMS_PROJECT_LINK" target="_blank">View Project</a>
+    </div>
+
+    <div class="project">
+      <h3>ATM Management System</h3>
+      <img src="ATM system.png" alt="ATM System">
+      <p>Core Java-based system implementing ATM functionalities.</p>
+      <a class="button" href="https://prajakta-yadav.github.io/FirstAnimation/" target="_blank">View Project</a>
+    </div>
+
+    <div class="project">
+      <h3>Tic Tac Toe Game</h3>
+      <img src="Tic Tac Toe.jpeg" alt="ATM System">
+      <p>Core Java-based system implementing ATM functionalities.</p>
+      <a class="button" href="https://prajakta-yadav.github.io/Tic-Toc-toe-game/" target="_blank">View Project</a>
+    </div>
+
+     <div class="project">
+      <h3>DOM Application</h3>
+      <img src="https://www.shutterstock.com/image-illustration/dom-acronym-document-object-modeling-600nw-2386113225.jpg" alt="DOM-Practice-1 image">
+      <p>Core JavaScript based DOM Application functionalities.</p>
+      <a class="button" href="https://prajakta-yadav.github.io/DOM-Practice-1/" target="_blank">View Project</a>
+    </div>
+
+    <div class="project">
+      <h3>Animation SucessLifecycle</h3>
+      <img src="SucessLifecycleimage.jpeg" alt="SucessLifecycle image">
+      <p>HTML, CSS based Animation Video</p>
+      <a class="button" href="https://sucuess-life-cycle-animation-prajakta.netlify.app/" target="_blank">View Project</a>
+    </div>
+
+     <div class="project">
+      <h3>Animation</h3>
+      <img src="Animation.png" alt="ATM System">
+      <p>HTML, CSS based Animation Video</p>
+      <a class="button" href="https://prajakta-yadav.github.io/FirstAnimation/" target="_blank">View Project</a>
+    </div>
+
+  </section>
+
+
+  <footer>© 2025 Prajakta Yadav. All rights reserved.</footer>
+
+</body>
+</html>

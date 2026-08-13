@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accordion Component</title>
+    <style>
+        .answer{
+            display: none;
+            margin-left: 10px;
+        }
+
+        .question{
+            cursor: pointer;
+            background: #f0f0f0;
+            padding: 5px;
+            border-radius: 5px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!--
+    An accordion component is a user interface (UI) element that groups related content into collapsible sections, with only one section visible at a time.
+    An accordion is used to show (and hide) HTML content. Use the w3-hide class to hide the accordion content. Use any kind of button to open and close the content.
+    -->
+    <div class="accordion">
+        <div class="item">
+            <h3 class="question">What is JavaScript?</h3>
+            <p class="answer">JavaScript is a programming language used to create dynamic websites.</p>
+        </div>
+
+        <div class="item">
+            <h3 class="question">What is HTML?</h3>
+            <p class="answer">HTML stands for HyperText Markup Language.</p>
+        </div>
+
+        <div class="item">
+            <h3 class="question">What is CSS?</h3>
+            <p class="answer">CSS stands for Cascading Style Sheets.</p>
+        </div>
+    </div>
+
+    <script>
+        const questions = document.querySelectorAll(".question");
+
+        questions.forEach(q => {
+            q.addEventListener("click", () => {
+                document.querySelectorAll(".answer").forEach(a => a.style.display = "none");
+                const answer = q.nextElementSibling;                 //The nextElementSibling property returns the next element in the same tree level. The nextElementSibling property is read-only.
+
+                answer.style.display = answer.style.display === "block" ? "none" : "block";  //In essence, this line of code toggles the visibility of an HTML element by switching its display CSS property between "block" (visible) and "none" (hidden).
+            });
+        });
+
+    </script>
+</body>
+</html>

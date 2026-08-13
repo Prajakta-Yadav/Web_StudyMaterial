@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/CSS/Style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    
+    <style>
+
+        body{
+            /*border: 5px solid black;*/
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header{
+            /*border: 5px solid black;*/
+            background-color: rgb(4, 56, 74);
+            text-align: center;
+            padding: 10px;
+            color: white;
+        }
+        #Navbar{
+            /*border: 5px solid black;*/
+            background-color: gray;
+            padding: 10px;
+        }
+
+        #Navbar ul{
+            list-style-type: none;
+            margin: 0;
+            padding: 10px;
+            overflow: hidden;
+        }
+        #Navbar ul li{
+            float: left;
+            margin-right: 20px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        a{
+            text-decoration: none;
+            color: white;
+        }
+        #About{
+            /*border: 5px solid black;*/
+            width: 700px;
+            height: 200px;
+            margin-left: 400px;
+            margin-right: 200px;
+            margin-top: 60px;
+        }
+
+        .section1{
+            /*border: 5px solid black;*/
+            display: flex;
+            margin-top: 50px;
+        }
+
+        #Profilepic{
+            /*border: 5px solid black;*/
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            margin-left: 100px;
+            margin-top: auto;
+        }
+
+        .about-grid{
+            /*border: 5px solid black;*/
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            width: 800px;
+            margin-left: 400px;
+            margin-top: 50px;
+        }   
+
+    </style>
+</head>
+<body>
+   
+    <header>
+        <h1>Prajakta Vinayak Yadav</h1>
+    </header>
+
+    <nav id="Navbar">
+     <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li><a href="Projects.html">Projects</a></li>
+        <li>Contact</li>
+     </ul>
+    </nav>
+
+    <main>
+
+    <div class="section1">
+        <img id="Profilepic" src="Profile Photo.jpeg" alt="">
+
+        <section id="About">
+            <h2>About Me</h2>
+<p>I'm Prajakta Vinayak Yadav, currently in my final year of B.Tech (Computer Science & Engineering) at <strong>SSIET College</strong>. I completed a diploma before continuing my degree and gained 13 months of professional experience at <strong>KPIT Technologies</strong>, where I worked with Java, Agile methodologies, SDLC practices, and Git. I enjoy building front-end experiences and am currently learning Angular to create dynamic, scalable applications.</p>
+
+        </section>
+    </div>
+
+
+    <div class="about-grid">
+    <div>
+        <h3>Skills</h3>
+            <ul class="skills">
+                <li>HTML5, CSS3, Responsive Design</li>
+                <li>JavaScript (ES6+), DOM manipulation</li>
+                <li>Angular (learning)</li>
+                <li>Java (Core), OOP concepts</li>
+                <li>Git, Agile / SCRUM, SDLC</li>
+            </ul>
+    </div>
+
+
+    <div>
+        <h3>Experience</h3>
+            <p><strong>KPIT Technologies</strong> — 13 months (Intern / Junior) — worked on Java-based projects, participated in Agile ceremonies, used Git for version control, and collaborated within cross-functional teams.</p>
+
+
+        <h3>Interests</h3>
+            <p>Reading, writing, and continual learning — I enjoy turning ideas into working, user-friendly applications.</p>
+        </div>
+    </div>
+        </section>
+
+    </div>
+
+    <div class="section2">
+        <section id="Projects">
+
+        </section>
+    </div>
+
+
+    <div class="section3">
+        <section id="Contact">
+
+        </section>
+    </div>
+     </main>
+
+     <footer>
+
+     </footer>
+</body>
+</html>
