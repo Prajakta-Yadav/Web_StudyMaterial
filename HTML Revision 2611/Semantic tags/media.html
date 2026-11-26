@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+     <h1>HTML Media Examples</h1>
+
+    <!-- AUDIO TAG -->
+    <h2>1. Audio</h2>
+    <audio controls>
+        <source src="sample-15s.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <!-- VIDEO, SOURCE AND TRACK TAGS -->
+    <h2>2. Video</h2>
+    <video width="400" controls>
+        <source src="SucessLifecyclerecording.mp4" type="video/mp4">
+        <track src="subtitles.vtt"
+               kind="subtitles"
+               srclang="en"
+               label="English">
+        Your browser does not support video.
+    </video>
+
+
+    <h2>Youtube Video</h2>
+    <iframe width="560" height="315" 
+    src="https://www.youtube.com/embed/Jf2a5dUqkI8?si=_70WrPwFw17Ukh53" 
+    title="YouTube video player" 
+    frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
+<iframe width="560" height="315" 
+src="https://www.youtube.com/embed/DazxsiFP_aE?si=V5BHnMAuZwkltIBv" 
+title="YouTube video player" frameborder="0" allow="accelerometer; 
+autoplay; clipboard-write; 
+encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <!-- PICTURE TAG -->
+    <h2>3. Responsive Image</h2>
+    <picture>
+        <source media="(max-width: 600px)"
+                srcset="lily.jpeg">
+
+        <source media="(max-width: 620px)"
+                srcset="Lotus.jpeg">
+
+        <source media="(min-width: 651px)"
+                srcset="rose.jpeg">
+
+        <img src="Marigold.jpeg"
+             alt="Nature Image"
+             width="400">
+    </picture>
+
+    <!-- DIALOG TAG -->
+    <h2>4. Dialog Box</h2>
+    <button onclick="document.getElementById('myDialog').showModal()">
+        Open Dialog
+    </button>
+
+    <dialog id="myDialog">
+        <h3>Welcome!</h3>
+        <p>This is an HTML Dialog Box.</p>
+
+        <button onclick="document.getElementById('myDialog').close()">
+            Close
+        </button>
+    </dialog>
+
+
+</body>
+</html>
