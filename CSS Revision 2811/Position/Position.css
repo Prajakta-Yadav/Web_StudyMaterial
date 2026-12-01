@@ -1,0 +1,38 @@
+.static {
+    position: static;
+    background: lightblue;
+    padding: 20px;
+}
+
+.relative {
+    position: relative;
+    background: lightgreen;
+    width: 300px;
+    height: 150px;
+    margin-top: 20px;
+    
+}
+
+.absolute {
+    position: absolute;
+    top: 100px;
+    right: 50px;
+    background: orange;
+    padding: 20px;
+}
+
+.fixed {
+    position: fixed;
+    right: 200px;
+    bottom: 20px;
+    background: red;
+    color: white;
+    padding: 15px;
+}
+
+.sticky {
+    position: sticky;
+    top: 10px;
+    background: yellow;
+    padding: 15px;
+}

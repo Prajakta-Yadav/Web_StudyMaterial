@@ -1,0 +1,277 @@
+CSS Writing Ways
+
+1. Inline   -> use for small element design
+2. Internal    -> Use for single small Webpage design
+3. External  -> Use for Reuseable design, large Web application, Multiple web page designs
+
+CSS Selectors
+
+1. Element   -> denoted by element name ex. h1, body, div etc.. 
+2. ID   -> Denoted by #
+3. Class  -> Denoted by . 
+
+above three selectors frequently used in js or ts  apply function,  dynamic design.. 
+ex. documentgetelementBy,  documentgetElementByID, documentgetElementByClassName..
+
+
+4. Descendent (nested) -> this selector apply style for all element which inside given parent element area...  ex. Header p{},   here apply design each p element which are present in header. 
+
+
+5. Child -> denoted by > 
+this selctor apply style for all directly  child element.. ex. div > h4 {}. here apply design only direct child element..
+
+6. grouping Selector  -> denoted by , 
+this selector applies the same styles to multiple elements
+ex. h1, p, div{}
+
+7.  Attribute -> this selector mostly used for design forms.. 
+ex. [attribute]
+input[required]{}
+
+input is element,.. required is attribute
+
+[attribute ="value"]
+input [type="text"]{}
+
+
+ here type is attribute, text is value.. 
+
+8. Pseudo-Classes  -> used for define special state of an element  
+	:hover
+	:active
+	:visited
+	:focus
+
+ex. 
+a:hover{
+color: red
+}
+
+a:active{}
+
+9. Psudeo-Elements -> used for style specific part of an element.. 
+	::before
+	::after
+	::first-letter
+	::first-line
+
+
+ex. 
+p::first-letter{
+font-size: 30px;
+}
+	
+10. Universal  -> denoted by * 
+used for define All element Styles... 
+
+CSS Colors format
+
+1. Color name ->  used direct names 
+ex. red, blue, pink etc..
+
+
+2. HEX ->  use hexadecimal values.. start from 00 to FF
+Written as #RRGGBB
+
+ex. color: #ff0000 ;    -> red
+
+3. RGB  -> use decimal values.. start from 0 to 255
+writtern as rgb(red, green, blue)
+
+
+ex. color: rgb(255, 0, 0);
+
+4. RGBA  -> used for transparency... Alpha represent opacity(transparency)
+stand for red , green, blue , Alpha..  
+range of Alpha 0 to 1..  
+
+ex. color: rgba(0,0,0, 0.5); 
+
+this create semi-transparent black background.. 
+
+
+CSS  Size Unites 
+
+1. px    -> direct value ex.. 30px, 20px 
+
+2. em    -> size depent on parent element. 
+
+<div>
+
+<h1>
+
+<p>       
+
+div {
+	font-size: 20px; 
+} 
+
+p{
+	font-size:1em;   //20px        2em -> 2* 20 = 40px etc.. 
+
+}
+
+em used for padding 
+
+
+3. rem    -> stand for root element.. root element is html
+rem size always depend on html elemnt size. by default its size is 16px..
+we can manually define it.. 
+
+html{
+
+	font-size: 40px;
+
+}
+
+
+p{
+	font-size: 1rem;  // 40px        2rem -> 2*40  = 80px etc.. 
+}
+
+rem used for give width, padding, margin
+
+4. %    -> used for declare hero section or big card Size 
+ex. hero{
+
+width: 80%;
+
+}
+
+
+5. VH  & VW -> Viewport Height  & Viewport Width
+used for declare big section, card height & width..
+ex. hero{
+
+height: 70vh;
+width: 50vh;   
+
+}
+
+
+CSS Background Property
+
+1. Background - size 
+	Cover
+	Contain 
+
+2. Background- repeat
+	repeat(default)
+	no-repeat
+	repeat-X    -> horizontally
+	repeat-Y   -> Vertically
+
+
+Shorthand :
+
+background: image repeat  position/ size 
+background: url(bg.jpg)  no-repeat center/Cover;  
+
+
+CSS Text & Font Properties
+
+1. color
+2. text-align  ->left, right, center
+3. text-decoration  ->underline, linethrough
+4. text-transform    -> uppercase, lowercase
+5. line-height
+6. letter-spacing
+7. word-spacing
+
+8. font-family
+9. font-weight
+10. font-size
+
+
+Display
+
+	1. block
+	2. inline
+	3. inline-block
+	4. flex
+	5.grid
+	6.none 
+
+visibility: hidden; 
+
+
+CSS Position 
+	1. Static 
+	2. Relative
+	3. Absolute
+	4. fixed
+	5. Sticky
+
+Flex 
+used for navigation bars, cards, forms, responsive layouts.. 
+
+display : flex
+flex-direction: row (default)
+	:row-reverse
+	:column
+	:column-reverse
+
+justify-content: flex-start
+	:flex-end
+	:center
+	:space-between 
+	:space-around
+	:space-evenly
+
+Align-items
+flex-wrap
+align-content
+gap
+
+flex-item Properties
+1. flex-grow
+2. flex-shrink
+3. flex-basis
+4. align-self
+5. order
+
+
+Grid
+	grid-column 
+	grid-row
+	grid-template-columns 
+	grid-template-rows
+	gap
+	
+
+Media Queries  -> used to create responsive websites
+
+
+Animation:
+	animation-name
+	animation-delay
+	animation-duration
+	animation-direction
+	animation-Fill-mode
+	animation-iteration-count
+	animation-timing-function
+
+@keyframes
+Transform:
+	translate()
+	rotate()	
+	scale()
+	skew()
+
+
+BootStrap 
+	2 ways for add bootstrap in our website
+		1. CDN Link 
+		2. Bootstrap Download Folder
+
+
+
+
+
+
+
+		
+
+
+
+

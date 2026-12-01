@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 200px  3fr 30%;
+    grid-template-rows: 100px  200px 300px;
+    gap: 25px;    
+    padding: 20px;
+
+}
+
+.card {
+    background-color: skyblue;
+    padding: 40px;
+    border-radius: 10px;
+    font-size: 20px;
+
+}
+
+
+@media (min-width:768px) {
+    .container{
+        grid-template-columns: repeat(4,1fr);
+
+    }
+
+    .card{
+
+        font-size: 60px;
+    }
+    
+}
+
+@media (max-width: 480px) {
+    .container{
+        grid-template-columns: 1fr;
+    }
+    
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+
+    </style>
+</head>
+<body>
+
+    <h2>Student Dashboard</h2>
+
+    <div class="container">
+        <div class="card" id="item1">Student 1</div>
+        <div class="card">Student 2</div>
+        <div class="card">Student 3</div>
+        <div class="card">Student 4</div>
+        <div class="card">Student 5</div>
+        <div class="card">Student 6</div>
+        <div class="card">Student 1</div>
+        <div class="card">Student 2</div>
+        <div class="card">Student 3</div>
+        <div class="card">Student 4</div>
+        <div class="card">Student 5</div>
+        <div class="card">Student 6</div>
+    </div>
+
+
+    <hr>
+
+
+
+</body>
+</html>
