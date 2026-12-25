@@ -1,0 +1,21 @@
+
+
+Javascript Intro
+
+----> Javascript is  a client- side scripting language that enables interaction between the user 
+and  the web page.. 
+
+we write Javascript Inline, Internal And External files similar as CSS 
+
+
+client side and server side scripting 
+
+Variable declaration
+
+var vs let  vs  Const
+
+var functional scoped ahe.. function chya baher access hot nahi.. function swatacha block scope tayar karte  tyamule let and const suddha block chya baher access nahit hot.. 
+
+let and const block scope ahet te loop chya baher access nahit hot... var access hote.. 
+
+Data types 
